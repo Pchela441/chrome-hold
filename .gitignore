@@ -1,0 +1,15 @@
+.runtime/
+artifacts/*
+!artifacts/.gitkeep
+recordings/*
+!recordings/.gitkeep
+
+# Private machine/chat context and development dependencies
+docs/LOCAL_STATE.md
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
