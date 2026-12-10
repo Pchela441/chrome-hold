@@ -2,6 +2,8 @@
 
 Открой корень клона Chrome Hold и выполни порядок AGENTS.md. Прочитай README.md, docs/PROJECT_STATE.md, docs/HISTORY.md, docs/ARCHITECTURE.md и docs/USAGE.md. Для задачи Mac — docs/MACOS_PORT.md и CONTRIBUTING.md. Проверь actual code, git status и git log. Приватные прошлые чаты не нужны; локальный checkpoint необязателен.
 
+Проект опубликован в https://github.com/Pchela441/chrome-hold, публичная main. Анонимный clone и тесты из него проверены. Отсутствие runtime, записей и приватной локальной памяти в клоне ожидаемо.
+
 Windows реализация завершена и испытана; Mac-порт пока только план. Текущие0/8/9 — цифры верхнего ряда с Ctrl+Alt. Старт0 ждёт новый полный browser+cursor frame, старый heldcache не подходит. Hold8 сохраняет PNG и CF_DIB; resume9 — только в выбранном закреплённом Chrome. Product не должен содержать test driver. Общее GPU удержание не устраняет Windows-привязки main.
 
 31 behavioral tests и Windows native/mock suites PASS. Реальные видео/снимки не публикуются, поэтому для доказательства на другой машине нужно заново записать тест и проверить сохранённые кадры. Читай TEST_REPORT_FINAL и TEST_CURSOR_START; ранний TEST_REPORT содержит неокончательный эксперимент.
